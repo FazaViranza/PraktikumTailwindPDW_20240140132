@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../ui/style.css">
+</head>
+<body class="bg-[#0f172a] text-white">
+
+    <nav class="bg-[#111827]/90 backdrop-blur-md shadow-lg p-4 sticky top-0 z-50 border-b border-cyan-500/20">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-3xl font-bold text-cyan-400 glow-text">PixelArena</h1>
+
+            <div class="space-x-6">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="katalog.html" class="nav-link">Catalog</a>
+                <a href="booking.html" class="text-cyan-400 font-semibold">Booking</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="max-w-xl mx-auto my-16 bg-[#111827] border border-cyan-500/20 p-8 rounded-2xl shadow-2xl shadow-cyan-500/10">
+
+        <h2 class="text-3xl font-bold text-center mb-8 text-cyan-400">
+            Booking Form
+        </h2>
+
+        <form class="space-y-6">
+
+            <div>
+                <label class="block mb-2 text-sm text-gray-300">
+                    Full Name
+                </label>
+
+                <input
+                    id="nama"
+                    type="text"
+                    placeholder="Enter your name"
+                    class="w-full bg-[#1f2937] border border-gray-700 rounded-xl p-3 outline-none focus:border-cyan-400"
+                >
+            </div>
+
+            <div>
+                <label class="block mb-2 text-sm text-gray-300">
+                    Select Setup
+                </label>
+
+                <select
+                    id="pilihanSetup"
+                    class="w-full bg-[#1f2937] border border-gray-700 rounded-xl p-3 outline-none focus:border-cyan-400"
+                >
+                    <option value="">-- Choose Setup --</option>
+                    <option value="VIP RGB Room">VIP RGB Room</option>
+                    <option value="PlayStation Lounge">PlayStation Lounge</option>
+                    <option value="Cyber Esports Booth">Cyber Esports Booth</option>
+                </select>
+            </div>
+
+            <div>
+                <label class="block mb-2 text-sm text-gray-300">
+                    Booking Date
+                </label>
+
+                <input
+                    id="tanggal"
+                    type="date"
+                    class="w-full bg-[#1f2937] border border-gray-700 rounded-xl p-3 outline-none focus:border-cyan-400"
+                >
+            </div>
+
+            <button
+                type="button"
+                onclick="kirimData()"
+                class="w-full bg-cyan-500 hover:bg-cyan-400 transition py-4 rounded-xl font-bold text-lg shadow-lg shadow-cyan-500/30"
+            >
+                Confirm Booking
+            </button>
+
+        </form>
+    </section>
+
+    <script src="../logic/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+[
+  {
+    "id": "s1",
+    "nama": "VIP RGB Room",
+    "harga": "Rp 50.000 / Hour",
+    "console": "PlayStation 5",
+    "spec": "RTX 4070 Ryzen 7",
+    "deskripsi": "Premium private gaming room with immersive RGB lighting and high-end setup.",
+    "image": "https://images.unsplash.com/photo-1593305841991-05c297ba4575?q=80&w=1200"
+  },
+
+  {
+    "id": "s2",
+    "nama": "Cyber Esports Booth",
+    "harga": "Rp 35.000 / Hour",
+    "console": "PC Gaming",
+    "spec": "RTX 4060 Intel i7",
+    "deskripsi": "Competitive esports station with ultra-fast monitor and mechanical keyboard.",
+    "image": "https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1200"
+  },
+
+  {
+    "id": "s3",
+    "nama": "PlayStation Lounge",
+    "harga": "Rp 40.000 / Hour",
+    "console": "PS5 VR",
+    "spec": "4K OLED Display",
+    "deskripsi": "Relax and enjoy console gaming with ultra comfortable lounge seating.",
+    "image": "https://images.unsplash.com/photo-1603481546579-65d935ba9cdd?q=80&w=1200"
+  },
+
+  {
+    "id": "s4",
+    "nama": "Streamer Studio",
+    "harga": "Rp 70.000 / Hour",
+    "console": "Streaming Setup",
+    "spec": "Dual Monitor RGB Mic",
+    "deskripsi": "Professional streaming room equipped with mic, camera, and lighting setup.",
+    "image": "https://images.unsplash.com/photo-1616588589676-62b3bd8b7f3d?q=80&w=1200"
+  },
+
+  {
+    "id": "s5",
+    "nama": "Retro Arcade Zone",
+    "harga": "Rp 25.000 / Hour",
+    "console": "Arcade Machine",
+    "spec": "Classic Retro Collection",
+    "deskripsi": "Enjoy nostalgic arcade games with authentic retro gaming machines.",
+    "image": "https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=1200"
+  },
+
+  {
+    "id": "s6",
+    "nama": "Ultimate Battle Arena",
+    "harga": "Rp 90.000 / Hour",
+    "console": "High-End Gaming PC",
+    "spec": "RTX 4090 240Hz Monitor",
+    "deskripsi": "The most powerful gaming setup for hardcore competitive players.",
+    "image": "https://images.unsplash.com/photo-1627856013091-fed6e4e30025?q=80&w=1200"
+  }
+]

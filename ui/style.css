@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    scroll-behavior: smooth;
+}
+
+.nav-link {
+    color: #d1d5db;
+    transition: 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #22d3ee;
+}
+
+.glow-text {
+    text-shadow: 0 0 10px rgba(34, 211, 238, 0.8);
+}
+
+.card-glow:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px rgba(34, 211, 238, 0.5);
+}
+
+.transition-custom {
+    transition: all 0.3s ease;
+}
